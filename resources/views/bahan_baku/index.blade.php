@@ -13,6 +13,8 @@
         <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
             <h5 class="mb-0">🍞 Data Bahan Baku — Andika Bakery</h5>
             <div>
+                <a href="{{ route('bahan-baku.index') }}" class="btn btn-light btn-sm">🥐 Bahan Baku</a>
+                <a href="{{ route('supplier.index') }}" class="btn btn-info btn-sm">🚚 Supplier</a>
                 <a href="{{ route('bahan-baku.create') }}" class="btn btn-success btn-sm">+ Tambah</a>
                 <form action="{{ route('logout') }}" method="POST" class="d-inline">
                     @csrf
